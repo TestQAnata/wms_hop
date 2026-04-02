@@ -53,8 +53,9 @@ public class DatabaseManager {
             )
         """;
 
-        // Попробуй создать остальные таблицы самостоятельно
+        // Создать остальные таблицы самостоятельно
         // (issues, issue_items - по желанию)
+
 
         try (Connection conn = getConnection();
              Statement stmt = conn.createStatement()) {
